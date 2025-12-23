@@ -4,130 +4,145 @@
 		<meta charset="utf-8">
 		<title>Bingo Noël 2023</title>
 		<link href="bingo.css" type="text/css" rel="stylesheet" media="all">
-		<script type="text/javascript" src="script.js" defer></script>
-		<script>year="2023"</script>
+		<script type="text/javascript" src="script.js" year="2023" defer></script>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 	</head>
 	<body>
 		<div class="title">
 			<a href="index.html">Le Grand Bingo de Noël 2023</a>
 		</div>
-		<div class="points">
-			<p>Points : <span id="point"></span></p>
+		<div class="score">
+			<p>Points : <span id="score"></span></p>
 		</div>
 		<div class="bingo">
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="2">
 				<div>
 					<p>"Depardieu"</p>
-					<p>2 points</p>
-					<p>+ 2 points s'il est défendu</p>
+					<p>+2</p>
+					<div class="bonus">
+						<input type="checkbox" onclick="save()" data-bonus=1>
+						<div>
+							<p>+2 si défendu</p>
+						</div>
+					</div>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="1">
 				<div>
 					<p>"Loi Immigration"</p>
-					<p>1 point</p>
+					<p>+1</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="5">
 				<div>
 					<p>Excuser la mort de Nahel</p>
-					<p>5 points</p>
-					<p>+ 5 points si la personne a donné pour la cagnotte du policier</p>
+					<p>+5</p>
+					<div class="bonus">
+						<input type="checkbox" onclick="save()" data-bonus=5>
+						<div>
+							<p>+5 si don à la cagnotte du policier</p>
+						</div>
+					</div>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="3">
 				<div>
 					<p>Justifier les massacres d'Israël ou du Hamas</p>
-					<p>3 points</p>
+					<p>+3</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="2">
 				<div>
 					<p>"Réforme des retraites"</p>
-					<p>2 points</p>
+					<p>+2</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="3">
 				<div>
 					<p>"Hanouna"</p>
-					<p>3 points</p>
+					<p>+3</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="4">
 				<div>
-					<p>"ChatGPT/IAs génératives"</p>
-					<p>4 points</p>
+					<p>"ChatGPT" ou "IAs génératives"</p>
+					<p>+4</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="3">
 				<div>
-					<p>Un cadeau écolo (truc en bois, livre Jancovici...)</p>
-					<p>3 points</p>
+					<p>Un cadeau écolo (truc en bois, livre de Jancovici...)</p>
+					<p>+3</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="2">
 				<div>
 					<p>"Oppenheimer" ou "Barbie"</p>
-					<p>2 points</p>
+					<p>+2</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="2">
 				<div>
 					<p>"Jeux Olympiques 2024"</p>
-					<p>2 points</p>
+					<p>+2</p>
 				</div>
 			</div>
-			<div>
-				<input type="checkbox" onclick="save()" data-points="1">
+			<div class="points">
+				<input type="checkbox" onclick="save()" data-points="2">
 				<div>
 					<p>"Blague discriminante"</p>
-					<p>1 point par minorité visée</p>
+					<p>+1</p>
+					<div class="bonus">
+						<input type="checkbox" onclick="save()" data-bonus=1>
+						<div>
+							<p>+1 si blague supplémentaire</p>
+						</div>
+					</div>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="2">
 				<div>
 					<p>Jugement sur la vie professionnelle ou personnelle d'une personne à table</p>
-					<p>2 points</p>
+					<p>+2</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="1">
 				<div>
 					<p>Opinion sur le Changement Climatique</p>
-					<p>1 point</p>
+					<p>+1</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="4">
 				<div>
 					<p>Un des plats est unanimement considéré raté</p>
-					<p>4 points</p>
+					<p>+4</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="3">
 				<div>
-					<p>Critiquer l'apparence de Miss France 2024</p>
-					<p>3 points</p>
+					<p>Critique de l'apparence de Miss France 2024</p>
+					<p>+3</p>
 				</div>
 			</div>
-			<div>
+			<div class="points">
 				<input type="checkbox" onclick="save()" data-points="3">
 				<div>
 					<p>"Punaises de lit"</p>
-					<p>3 points</p>
+					<p>+3</p>
 				</div>
 			</div>
 		</div>
