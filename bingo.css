@@ -18,7 +18,7 @@ html
 	font-family: main;
 	color: #ffffff;
 	width: 100%;
-	animation: background 30s linear infinite;
+	animation: background 20s linear infinite;
 }
 
 body
@@ -41,12 +41,13 @@ div.title
 
 div.title > a
 {
-	cursor: pointer;
 	color: inherit;
 	text-decoration: none;
+	font-size: 8vw;
 	font-family: title;
 	text-align: center;
-	text-shadow: 0 0 20px #ffecad;
+	text-shadow: 0 0 3vw #ffecad;
+	margin: 4vw 0 4vw 0;
 	padding: 0;
 }
 
@@ -65,8 +66,10 @@ div.score
 
 div.score > p
 {
+	font-size: 4vw;
 	text-align: center;
-	text-shadow: 0 0 20px #ffde71;
+	text-shadow: 0 0 3vw #ffde71;
+	margin: 0 0 4vw 0;
 	padding: 0;
 }
 
@@ -78,7 +81,7 @@ div.bingo
 	justify-content: space-evenly;
 	align-items: space-evenly;
 	flex-wrap: wrap;
-	margin: 1vw;
+	margin: 0;
 	padding: 0;
 }
 
@@ -94,12 +97,20 @@ div.points > input[type=checkbox], div.bonus > input[type=checkbox]
 	opacity: 0;
 }
 
+div.points > div > p, div.bonus > div > p
+{
+	font-size: 2.5vw;
+	text-align: center;
+	margin: 0 1vw 0 1vw;
+	padding: 0;
+}
+
 div.points
 {
 	position: relative;
 	width: 22vw;
 	height: 22vw;
-	margin: 1vw;
+	margin: 1vw 0 1vw 0;
 	padding: 0;
 }
 
@@ -111,36 +122,30 @@ div.points > div
 	align-items: center;
 	width: 100%;
 	height: 100%;
-	box-shadow: 0 0 20px rgba(187,27,27,1);
+	box-shadow: 0 0 1.5vw rgba(187,27,27,1);
 	background: linear-gradient(45deg, rgba(55,0,0,1) 0%, rgba(187,27,27,1) 100%);
 	border-radius: 2vw;
-	transition: all 0.3s ease;
+	transition: all 0.2s ease;
 }
 
 div.points > input[type=checkbox]:hover + div
 {
 	filter: brightness(1.3);
-	transition: all 0.3s ease;
+	transition: all 0.2s ease;
 }
 
 div.points > input[type=checkbox]:checked + div
 {
 	background: linear-gradient(45deg, rgba(0,55,2,1) 0%, rgba(27,187,43,1) 100%);
-	box-shadow: 0 0 20px rgba(27,187,43,1);
+	box-shadow: 0 0 1.5vw rgba(27,187,43,1);
 	transform: rotate(360deg);
-	transition: all 0.3s ease;
-}
-
-div.points > div > p
-{
-	margin: 5px;
-	padding: 0;
-	text-align: center;
+	transition: all 0.2s ease;
 }
 
 div.bonus
 {
 	position: relative;
+	width: 90%;
 }
 
 div.bonus > input[type="checkbox"]:disabled
@@ -156,119 +161,25 @@ div.bonus > div
 	align-items: center;
 	width: 100%;
 	height: 100%;
-	padding: 4px;
+	margin: 0;
+	padding: 0.5vw;
 	border: solid;
 	border-width: 0.5vw;
 	border-color: transparent;
-	border-radius: 1vw;
-	transition: all 0.3s ease;
+	border-radius: 1.5vw;
+	transition: all 0.2s ease;
 }
 
 div.bonus > input[type=checkbox]:hover + div
 {
 	border-color: #ffde7132;
-	transition: all 0.3s ease;
+	transition: all 0.2s ease;
 }
 
 div.bonus > input[type=checkbox]:checked + div
 {
 	border-color: #ffde71;
-	transition: all 0.3s ease;
-}
-
-div.bonus > div > p
-{
-	margin: 5px;
-	padding: 0;
-	text-align: center;
-}
-
-@media (min-width: 800px)
-{
-	div.title > a
-	{
-		font-size: 90px;
-		margin: 50px 0 50px 0;
-	}
-
-	div.score > p
-	{
-		font-size: 45px;
-		margin: 0 0 50px 0;
-	}
-
-	div.points > div > p
-	{
-		font-size: 30px;
-	}
-
-	div.bonus > div > p
-	{
-		font-size: 30px;
-	}
-}
-
-@media (min-width: 500px) and (max-width: 800px)
-{
-	div.title > a
-	{
-		font-size: 55px;
-		margin: 20px 0 20px 0;
-	}
-
-	div.score > p
-	{
-		font-size: 15px;
-		margin: 0 0 20px 0;
-	}
-
-	div.points > div > p
-	{
-		font-size: 10px;
-	}
-
-	div.bonus > div > p
-	{
-		font-size: 10px;
-	}
-}
-
-@media (min-width: 300px) and (max-width: 500px)
-{
-	div.title > a
-	{
-		font-size: 35px;
-		margin: 10px 0 10px 0;
-	}
-
-	div.score > p
-	{
-		font-size: 10px;
-		margin: 0 0 10px 0;
-	}
-
-	div.points > div > p
-	{
-		font-size: 6px;
-	}
-
-	div.bonus > div > p
-	{
-		font-size: 6px;
-	}
-}
-
-@media (max-width: 300px)
-{
-	div.points > div > p
-	{
-		display: none;
-	}
-
-	div.bonus > div > p
-	{
-		display: none;
-	}
+	transition: all 0.2s ease;
 }
 
 @keyframes background
